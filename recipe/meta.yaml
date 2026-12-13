@@ -3,7 +3,7 @@
 
 package:
   name: r-philentropy
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9d69d95382e3c060de8f5b1bc4453637a1e9d4ac8379e82344256d9ebccfa6ff
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
